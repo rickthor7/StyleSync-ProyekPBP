@@ -1,6 +1,6 @@
-# Tailor Trend Pro
+#StyleSync
 
-Tailor Trend Pro adalah sebuah aplikasi web berbasis **React + TypeScript** yang dirancang untuk mendukung digitalisasi layanan **fashion dan penjahitan (tailor)**. Aplikasi ini menyediakan antarmuka modern, responsif, dan mudah digunakan untuk menampilkan tren fashion, layanan tailor, serta pengelolaan tampilan berbasis komponen modern.
+StyleSync merupakan sebuah platform custom fashion berbasis web yang menghubungkan tiga aktor utama konsumen, penjahit, dan penjual kain ke dalam satu ekosistem terpadu. Platform ini dikembangkan dengan dukungan teknologi kecerdasan buatan (AI) dan Internet of Things (IoT) untuk menciptakan proses pembuatan pakaian yang lebih personal, efisien, dan terintegrasi secara digital.
 
 Proyek ini dibangun menggunakan **Vite** sebagai build tool, **Tailwind CSS** untuk styling, serta **shadcn/ui dan Radix UI** untuk komponen antarmuka yang konsisten dan reusable.
 
@@ -33,7 +33,7 @@ Tujuan utama dari pengembangan Tailor Trend Pro adalah:
 ## Struktur Folder
 
 ```
-tailor-trend-pro/
+StyleSync/
 ├── public/
 ├── src/
 │   ├── components/
@@ -57,7 +57,7 @@ tailor-trend-pro/
 ### 1. Clone Repository
 ```
 git clone <repository-url>
-cd tailor-trend-pro
+cd StyleSync
 ```
 
 ### 2. Install Dependencies
